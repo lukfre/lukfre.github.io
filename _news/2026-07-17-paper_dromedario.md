@@ -5,7 +5,7 @@ title: >
 date: 2026-07-17
 inline: false
 related_posts: false
-bib_key: gioffre-2026-dromedario3
+bib_key: gioffré2026dromedario3localizingtulu
 flag: 🇮🇹
 logo: assets/img/logo_ClicIt_2026.png
 logo_width: 50%
@@ -21,10 +21,11 @@ shields:
       color: FCD21D,
       url: "https://huggingface.co/datasets/sapienzanlp/dromedario-3-sft-dataset",
     }
+  - { label: Paper, message: arXiv, color: b31b1b, url: "https://arxiv.org/abs/2612.26382" }
   - { label: GitHub, message: Code, color: blue, url: "https://github.com/sapienzanlp/Dromedario_3" }
 ---
 
-> ⚠️ _Proceedings to be published soon_.
+> ⚠️ _Official proceedings to be published soon_.
 
 <center>
     <div style="width: 30%; overflow: hidden;">
